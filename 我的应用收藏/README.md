@@ -1,0 +1,26 @@
+# 我的应用收藏
+
+换手机时打开本页，逐个点链接下载安装。只放链接，不存文件。
+
+## 自研小应用（带自动更新，装最新版即可）
+
+| 应用 | 用途 | 下载 |
+|---|---|---|
+| 纳指ETF看盘 | 159509/纳指ETF行情、溢价、成分股、模拟盘 | https://github.com/lijun318567741/nasdaq-etf-app |
+| 扫码助手 | 连续扫码去重、拍照留痕、文字识别生成二维码 | https://github.com/lijun318567741/qr-assistant-app |
+| 文件管家 | 本地文件分类汇总、清理、回收站 | https://github.com/lijun318567741/file-manager-app |
+
+## 收藏的第三方软件
+
+| 应用 | 用途 | 下载 |
+|---|---|---|
+| FlClash | Clash Meta 代理客户端，支持 vless | https://github.com/concord-net/FlClash/releases/latest |
+| MiXplorer | 文件管理器（XDA 版免费） | https://mixplorer.com |
+| MusicFree | 免费听歌播放器（需装插件） | https://github.com/maotoumao/MusicFree/releases |
+| 洛雪音乐 | 免费听歌播放器（需加音源） | https://github.com/lyswhut/lx-music-mobile/releases |
+
+## 说明
+
+- 自研应用仓库里有各版本 APK，装最新版，打开自动更新。
+- 第三方软件去官方发布页下 arm64 版。
+- 含订阅链接、密钥的配置文件不要放进本仓库。
