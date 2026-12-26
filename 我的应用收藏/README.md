@@ -21,6 +21,7 @@
 | MusicFree | 免费听歌播放器（需装插件） | https://github.com/maotoumao/MusicFree/releases |
 | 洛雪音乐 | 免费听歌播放器（需加音源） | https://github.com/lyswhut/lx-music-mobile/releases |
 | Nagram | Telegram 第三方客户端（开源，防撤回/翻译/多账号；Nekogram 有注入泄密报告，不要用） | https://github.com/NextAlone/Nagram/releases/latest |
+| Smart Launcher 6 | 桌面自动分类整理（6.6 build 031，XAPK 需分包安装器） | https://www.smartlauncher.net/ |
 
 ## 说明
 
