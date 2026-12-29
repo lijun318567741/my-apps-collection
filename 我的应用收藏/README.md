@@ -11,7 +11,7 @@
 | 文件管家 | 本地文件分类汇总、清理、回收站 | https://github.com/lijun318567741/file-manager-app |
 | CF优选扫描 | 在自己网络里全量筛 Cloudflare IP，找出最快的优选名单 | https://github.com/lijun318567741/cf-ip-scanner-app |
 | 境外测速 | 测10家境外大厂IP延迟与下载（Cloudflare/Google/AWS/Azure/Akamai/Fastly/Meta/Telegram/GitHub/Apple） | https://github.com/lijun318567741/overseas-speed-app |
-| 桌面管家 | 自研桌面管理，自动分类（含出国单独分类） | https://github.com/lijun318567741/desktop-manager-app
+| 桌面管家 | 自研桌面管理，自动分类（含出国单独分类） | https://github.com/lijun318567741/desktop-manager-app |
 
 ## 收藏的第三方软件
 
@@ -24,6 +24,7 @@
 | Nagram | Telegram 第三方客户端（开源，防撤回/翻译/多账号；Nekogram 有注入泄密报告，不要用） | https://github.com/NextAlone/Nagram/releases/latest |
 | Smart Launcher 6 | 桌面自动分类整理（6.6 build 031，XAPK 需分包安装器） | https://www.smartlauncher.net/ |
 | GitTrove | GitHub开源应用商城，收录400+开源软件，IP优选加速下载（Win/macOS，MIT免费） | https://github.com/lifei6671/github-downloader/releases/latest |
+| ModLab Sandbox v1.4.0 | 内置沙箱分身双开：应用多开、数据隔离、Xposed模块、隐身防检测；更新后沙盒应用闪退先清该应用数据再打开；Muse不适合放沙盒运行 | https://github.com/laoxinH/modlab-sandbox/releases |
 
 ## 说明
 
