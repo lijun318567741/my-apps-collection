@@ -64,8 +64,13 @@ nav button.on{color:var(--accent);font-weight:700}
 </head>
 <body>
 <header>
-  <div class="logo">在线<span>视频</span></div>
-  <div class="tagline">公开免费影片 · Internet Archive / PeerTube / Wikimedia / NASA</div>
+  <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px">
+    <div>
+      <div class="logo">在线<span>视频</span></div>
+      <div class="tagline">公开免费影片 · Internet Archive / PeerTube / Wikimedia / NASA</div>
+    </div>
+    <button id="updateBtn" style="flex:0 0 auto;background:var(--card2);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer">检查更新</button>
+  </div>
 </header>
 <main id="main"></main>
 <nav id="nav">
@@ -131,12 +136,12 @@ async function commonsSearch(q,limit,latest){
   const p=new URLSearchParams({action:'query',format:'json',list:'search',srsearch:(q?q+' ':'')+'filetype:video',
     srnamespace:'6',srlimit:String(limit||20),origin:'*'});
   if(latest)p.set('srsort','create_timestamp_desc');
-  const j=await getJSON('https://commons.wikimedia.org/w/api.php?'+p,{'Api-User-Agent':'MuseOnlineVideo/1.0'});
+  const j=await getJSON('https://commons.wikimedia.org/w/api.php?'+p,{'Api-User-Agent':'MuseOnlineVideo/1.1'});
   const hits=j.query?.search||[];if(!hits.length)return[];
   const dates={};hits.forEach(h=>dates[h.title]=h.timestamp);
   const p2=new URLSearchParams({action:'query',format:'json',titles:hits.map(h=>h.title).join('|'),
     prop:'imageinfo',iiprop:'url|size|mime|extmetadata',iiurlwidth:'640',origin:'*'});
-  const j2=await getJSON('https://commons.wikimedia.org/w/api.php?'+p2,{'Api-User-Agent':'MuseOnlineVideo/1.0'});
+  const j2=await getJSON('https://commons.wikimedia.org/w/api.php?'+p2,{'Api-User-Agent':'MuseOnlineVideo/1.1'});
   return Object.values(j2.query?.pages||{}).map(pg=>{
     const ii=pg.imageinfo?.[0]||{};
     const clean=pg.title.replace(/^File:/,'').replace(/\.(webm|ogv|mp4|mov)$/i,'').replace(/_/g,' ');
@@ -406,6 +411,10 @@ document.querySelectorAll('#nav button').forEach(b=>{
   };
 });
 renderHome();
+document.getElementById('updateBtn').onclick=()=>{
+  if(window.AndroidBridge&&AndroidBridge.checkUpdate)AndroidBridge.checkUpdate();
+  else alert('请在 App 内检查更新');
+};
 </script>
 </body>
 </html>

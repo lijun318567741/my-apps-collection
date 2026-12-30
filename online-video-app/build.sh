@@ -22,13 +22,13 @@ echo "== aapt2 link =="
   --java "$OUT/gen" \
   --min-sdk-version 24 \
   --target-sdk-version 34 \
-  --version-code 1 \
-  --version-name 1.0 \
+  --version-code 2 \
+  --version-name 1.1 \
   "$OUT/res.zip"
 
 echo "== javac =="
 find "$SRC/java" "$OUT/gen" -name '*.java' > "$OUT/sources.txt"
-javac -encoding UTF-8 -source 8 -target 8 -bootclasspath "$ANDROID_JAR" \
+javac -encoding UTF-8 --release 8 -cp "$ANDROID_JAR" \
   -d "$OUT/classes" @"$OUT/sources.txt"
 
 echo "== d8 =="

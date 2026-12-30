@@ -28,17 +28,29 @@ public class MainActivity extends Activity {
     private View customView;
     private WebChromeClient.CustomViewCallback customCallback;
     private volatile String hlsReferer = "";
+    private UpdateManager updateManager;
 
     public class Bridge {
         @JavascriptInterface
         public void setReferer(String referer) {
             hlsReferer = referer == null ? "" : referer;
         }
+
+        @JavascriptInterface
+        public void checkUpdate() {
+            runOnUiThread(() -> updateManager.checkUpdate(true));
+        }
+
+        @JavascriptInterface
+        public String getVersionName() {
+            return updateManager.currentVersionName();
+        }
     }
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        updateManager = new UpdateManager(this);
         root = new FrameLayout(this);
         root.setBackgroundColor(Color.parseColor("#0b0e14"));
 
@@ -62,7 +74,7 @@ public class MainActivity extends Activity {
         s.setAllowUniversalAccessFromFileURLs(true);
         s.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
         s.setCacheMode(WebSettings.LOAD_DEFAULT);
-        s.setUserAgentString(s.getUserAgentString() + " MuseOnlineVideo/1.0");
+        s.setUserAgentString(s.getUserAgentString() + " MuseOnlineVideo/1.1");
 
         webView.addJavascriptInterface(new Bridge(), "AndroidBridge");
         webView.setWebViewClient(new WebViewClient() {
@@ -137,6 +149,9 @@ public class MainActivity extends Activity {
         } else {
             webView.loadUrl("file:///android_asset/www/index.html");
         }
+
+        // 启动自动检查更新（静默失败，不打扰看视频）
+        webView.postDelayed(() -> updateManager.checkUpdate(false), 3000);
     }
 
     private void exitCustomView() {
