@@ -6,7 +6,7 @@
 
 | 应用 | 用途 | 下载 |
 |---|---|---|
-| 纳指ETF看盘 v5.7 | 159509/纳指ETF行情、溢价、成分股、模拟盘 | https://github.com/lijun318567741/nasdaq-etf-app |
+| 纳指ETF看盘 v5.8 | 159509/纳指ETF行情、溢价、成分股、模拟盘；盘前分时04:00起完整分钟线+本地缓存，杀App重进仍完整 | https://github.com/lijun318567741/nasdaq-etf-app |
 | 扫码助手 | 连续扫码去重、拍照留痕、文字识别生成二维码 | https://github.com/lijun318567741/qr-assistant-app |
 | 文件管家 v2.3 | 本地文件分类汇总、智能识别垃圾分级、搜索中文应用名、缩略图、底部常驻批量删除、回收站 | https://github.com/lijun318567741/file-manager-app |
 | CF优选扫描 | 在自己网络里全量筛 Cloudflare IP，找出最快的优选名单 | https://github.com/lijun318567741/cf-ip-scanner-app |
