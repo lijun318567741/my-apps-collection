@@ -10,7 +10,7 @@
 | 扫码助手 | 连续扫码去重、拍照留痕、文字识别生成二维码 | https://github.com/lijun318567741/qr-assistant-app |
 | 文件管家 v2.3 | 本地文件分类汇总、智能识别垃圾分级、搜索中文应用名、缩略图、底部常驻批量删除、回收站 | https://github.com/lijun318567741/file-manager-app |
 | CF优选扫描 | 在自己网络里全量筛 Cloudflare IP，找出最快的优选名单 | https://github.com/lijun318567741/cf-ip-scanner-app |
-| 境外测速 | 测10家境外大厂IP延迟与下载（Cloudflare/Google/AWS/Azure/Akamai/Fastly/Meta/Telegram/GitHub/Apple） | https://github.com/lijun318567741/overseas-speed-app |
+| 境外测速 v1.2 | 测10家境外大厂IP延迟与下载；新增导出最快IP清单（按大厂/实测地区分组）与单独FlClash配置（本地模板替换、五家官方口径、Akamai/Google降级标注） | https://github.com/lijun318567741/overseas-speed-app |
 | 桌面管家 | 自研桌面管理，自动分类（含出国单独分类） | https://github.com/lijun318567741/desktop-manager-app |
 
 ## 收藏的第三方软件
